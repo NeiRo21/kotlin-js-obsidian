@@ -5,8 +5,8 @@ group = "io.github.neiro21"
 version = "0.1.0"
 
 plugins {
-    kotlin("multiplatform") version "2.4.21"
-    id("io.github.sgrishchenko.karakum") version "1.0.0-alpha.133"
+    kotlin("multiplatform") version "2.5.0"
+    id("io.github.sgrishchenko.karakum") version "1.0.0-alpha.137"
     id("io.github.turansky.seskar") version "4.70.0"
 }
 
