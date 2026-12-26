@@ -6,7 +6,7 @@ import io.github.sgrishchenko.karakum.extension.plugins.configurable.NumberPlugi
 import io.github.sgrishchenko.karakum.generate
 import js.array.ReadonlyArray
 import typescript.sync.CompilerOptions
-import wrappergen.inheritanceModifiers.addOpenModifier
+import wrappergen.inheritanceModifiers.addOpenClassModifier
 import wrappergen.inheritanceModifiers.addOverrideModifier
 import wrappergen.plugins.ignoreGlobalAugmentation
 
@@ -60,7 +60,7 @@ suspend fun main(args: ReadonlyArray<String>) {
         )
         inheritanceModifiers = listOf(
             addOverrideModifier,
-            addOpenModifier,
+            addOpenClassModifier,
         )
     }
 }

@@ -7,7 +7,7 @@ import typescript.ast.ClassDeclaration
 import typescript.ast.SyntaxKind
 import typescript.ast.`is`.isClassDeclaration
 
-val addOpenModifier = resolve(
+val addOpenClassModifier = resolve(
     "open" to match {
         match { node, _ -> isClassDeclaration(node) &&
                 node.unsafeCast<ClassDeclaration>().modifiers?.any {
