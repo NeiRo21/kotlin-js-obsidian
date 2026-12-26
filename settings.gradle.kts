@@ -12,3 +12,5 @@ dependencyResolutionManagement {
         }
     }
 }
+
+includeBuild("wrappergen")

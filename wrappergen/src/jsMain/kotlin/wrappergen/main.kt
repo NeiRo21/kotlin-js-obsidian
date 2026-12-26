@@ -1,22 +1,20 @@
-package io.github.neiro21.js.obsidian.karakum
+package wrappergen
 
-import io.github.neiro21.js.obsidian.karakum.inheritanceModifiers.addOpenModifier
-import io.github.neiro21.js.obsidian.karakum.inheritanceModifiers.addOverrideModifier
-import io.github.neiro21.js.obsidian.karakum.plugins.addUnionCompanionObject
-import io.github.neiro21.js.obsidian.karakum.plugins.ignoreGlobalAugmentation
 import io.github.sgrishchenko.karakum.configuration.NamespaceStrategy
 import io.github.sgrishchenko.karakum.configuration.ignore
 import io.github.sgrishchenko.karakum.extension.plugins.configurable.NumberPlugin
 import io.github.sgrishchenko.karakum.generate
 import js.array.ReadonlyArray
 import typescript.sync.CompilerOptions
+import wrappergen.inheritanceModifiers.addOpenModifier
+import wrappergen.inheritanceModifiers.addOverrideModifier
+import wrappergen.plugins.ignoreGlobalAugmentation
 
 suspend fun main(args: ReadonlyArray<String>) {
     generate(args) {
         plugins = listOf(
             NumberPlugin(defaultNumberType = "Int"),
             ignoreGlobalAugmentation,
-            addUnionCompanionObject,
         )
 
         input = listOf("*.d.ts")

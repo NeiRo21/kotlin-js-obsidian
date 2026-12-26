@@ -1,4 +1,4 @@
-package io.github.neiro21.js.obsidian.karakum.plugins
+package wrappergen.plugins
 
 import io.github.sgrishchenko.karakum.extension.Plugin
 import io.github.sgrishchenko.karakum.extension.createPlugin

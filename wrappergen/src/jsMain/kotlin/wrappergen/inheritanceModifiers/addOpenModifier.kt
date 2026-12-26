@@ -1,4 +1,4 @@
-package io.github.neiro21.js.obsidian.karakum.inheritanceModifiers
+package wrappergen.inheritanceModifiers
 
 import io.github.sgrishchenko.karakum.extension.match
 import io.github.sgrishchenko.karakum.extension.resolve
